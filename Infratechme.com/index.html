@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFRATECH - Innovative Vision in Technology</title>
+    <!-- Load Tailwind CSS for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="style.css">
+    <style>
+       
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="header-bg shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-extrabold text-blue-700 tracking-wider" onclick="navigate('home')">
+                        INFRATECH
+                    </a>
+                    <p class="text-xs text-secondary font-medium">Innovative Vision in Technology</p>
+                </div>
+
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" id="nav-home" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('home')">Home</a>
+                        <a href="#vision" id="nav-vision" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('vision')">Vision & Mission</a>
+                        <a href="#services" id="nav-services" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('services')">Our Services</a>
+                        <a href="#values" id="nav-values" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('values')">Our Values</a>
+                        <a href="#about" id="nav-about" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('about')">About Us</a>
+                        <a href="#careers" id="nav-careers" class="nav-link text-white hover:bg-blue-700 px-3 py-2 rounded-md text-sm font-medium transition" onclick="navigate('careers')">Careers</a>
+                        <a href="#contact" id="nav-contact" class="nav-link bg-secondary text-primary font-bold px-4 py-2 rounded-full text-sm hover:opacity-90 transition shadow-md" onclick="navigate('contact')">Contact Us</a>
+                    </div>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-blue-800 focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+                        <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('home')">Home</a>
+                <a href="#vision" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('vision')">Vision & Mission</a>
+                <a href="#services" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('services')">Our Services</a>
+                <a href="#values" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('values')">Our Values</a>
+                <a href="#about" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('about')">About Us</a>
+                <a href="#careers" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('careers')">Careers</a>
+                <a href="#contact" class="mobile-nav-link text-white hover:bg-blue-700 block px-3 py-2 rounded-md text-base font-medium" onclick="navigate('contact')">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Sections (SPA "Pages") -->
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+
+        <!-- 1. Home Section -->
+       <section class="hero-slider bg-white py-16 md:py-24 text-center">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4 animate-fade-in">We Deliver Technology With Satisafaction</h1>
+                <p class="text-lg md:text-xl text-white mb-8 max-w-2xl mx-auto animate-fade-in-delay">
+                    Your trusted partner for efficient and eco-friendly waste management in Abu Dhabi.
+                </p>
+                <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105">
+                    Get in Touch
+                </a>
+            </div>
+        </section>
+
+
+        <section id="home" class="section-content pt-16">
+            <div class="lg:flex lg:items-center lg:justify-between">
+                <div class="lg:w-1/2">
+                    <h1 class="text-5xl font-extrabold text-primary mb-4 leading-tight">Your Technology Transformation Starts From Here!</h1>
+                    <p class="text-xl text-gray-700 mb-8">INFRATECH FOR IT NETWORK SERVICES LLC has an innovative vision in technology. We provide high-quality technical services across the Middle East Region, specializing in systems management, network management, and ELV management.</p>
+                    <div class="space-y-4">
+                        <p class="flex items-start text-lg text-gray-600">
+                            <svg class="flex-shrink-0 mr-3 h-6 w-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            ADMCC, SIRA, and Abu Dhabi Police Certified Integrator.
+                        </p>
+                        <p class="flex items-start text-lg text-gray-600">
+                            <svg class="flex-shrink-0 mr-3 h-6 w-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            We help organizations reduce IT costs and improve interoperability.
+                        </p>
+                    </div>
+                    <div class="mt-10 flex space-x-4">
+                        <button onclick="navigate('services')" class="bg-primary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-800 transition transform hover:scale-105">Explore Our Services</button>
+                        <button onclick="navigate('contact')" class="bg-gray-200 text-primary font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-300 transition transform hover:scale-105">Get in Touch</button>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 mt-10 lg:mt-0 lg:ml-12">
+                    <!-- Placeholder image for visual appeal -->
+                    <img src="https://placehold.co/600x400/0d47a1/ffffff?text=Technology+Solutions" alt="Modern Technology Solutions" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+
+            <!-- Home Page Key Features Grid -->
+            <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-primary service-card">
+                    <h3 class="text-2xl font-semibold text-primary mb-2">Complete ICT Solution</h3>
+                    <p class="text-gray-600">Focus on improving digital literacy, data literacy, and using emerging technologies to optimize communication channels.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-primary service-card">
+                    <h3 class="text-2xl font-semibold text-primary mb-2">Modern Security & AV</h3>
+                    <p class="text-gray-600">Designing and modeling entire security solution systems, architectural layout, IT resources, and complete infrastructure.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-primary service-card">
+                    <h3 class="text-2xl font-semibold text-primary mb-2">Structured Cabling</h3>
+                    <p class="text-gray-600">Providing a complete system of cabling and associated hardware for comprehensive Telecommunications infrastructure.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 2. Vision & Mission Section -->
+        <section id="vision" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-8 text-center border-b-2 border-secondary pb-4">Our Vision & Mission</h2>
+
+            <div class="max-w-4xl mx-auto space-y-12">
+                <div class="bg-white p-8 rounded-xl shadow-xl">
+                    <h3 class="text-3xl font-bold text-secondary mb-4 flex items-center">
+                        <svg class="h-8 w-8 mr-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        Vision
+                    </h3>
+                    <p class="text-lg text-gray-700">It is a guiding light to current and future engineers that brings with it an assurance that the technology leaders of our team are governed by something greater than themselves. The technology vision and strategy is in service to the greater vision of INFRATECH, setting a longer-term course for building resilience and strength into the team.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-xl">
+                    <h3 class="text-3xl font-bold text-secondary mb-4 flex items-center">
+                        <svg class="h-8 w-8 mr-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 18a.9.9 0 001.2.9L12 18l5.8 2.9a.9.9 0 001.2-.9L18 7m-3 7l2-2m-2 2l-2-2"></path></svg>
+                        Mission: Quality Service leads to Success
+                    </h3>
+                    <ul class="list-disc list-inside text-lg text-gray-700 space-y-3 pl-5">
+                        <li>Make sure to provide quality services to our clients and that will lead to the success of the firm.</li>
+                        <li>Keeping customers at the heart is the key factor in our business approach.</li>
+                        <li>Maintain a clear vision of the direction INFRATECH works towards making a reality, fostering transparency and team involvement.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 3. Our Services & Clients Section -->
+        <section id="services" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-4 text-center">Our Services & Solutions</h2>
+            <p class="text-xl text-gray-600 mb-12 text-center">Providing comprehensive IT, Network, and ELV management solutions.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service Cards -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">IT Business Enterprise Solutions & Support</h3>
+                    <p class="text-sm text-gray-600">Complete solutions and reliable support for all business IT needs.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">Structured Cabling & Fiber Network Solutions</h3>
+                    <p class="text-sm text-gray-600">High-performance data and voice infrastructure.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">CCTV Solutions & Support</h3>
+                    <p class="text-sm text-gray-600">Modern security surveillance and maintenance.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">Access Control & Time Attendance</h3>
+                    <p class="text-sm text-gray-600">Secure entry systems and reliable staff monitoring.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">PA System Solutions</h3>
+                    <p class="text-sm text-gray-600">Public Address and sound system installation.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">Enterprise Wireless Solutions</h3>
+                    <p class="text-sm text-gray-600">Robust and scalable enterprise Wi-Fi networks.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">SMA TV Solutions for Buildings</h3>
+                    <p class="text-sm text-gray-600">Integrated TV distribution systems for residential and commercial units.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-lg border-l-4 border-secondary service-card">
+                    <h3 class="text-lg font-semibold text-primary mb-2">Data Center Solutions</h3>
+                    <p class="text-sm text-gray-600">Complete architectural layout and infrastructure design.</p>
+                </div>
+            </div>
+
+            <!-- Clients and Brands Section -->
+            <div class="mt-16">
+                <h3 class="text-3xl font-bold text-primary mb-8 text-center">Major Clients & Partners</h3>
+                <p class="text-lg text-gray-600 mb-6 text-center">We are proud to serve leading organizations across the Middle East and partner with top global technology brands.</p>
+                <!-- Client Logos (Represented by text/boxes) -->
+                <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10 p-6 bg-white rounded-xl shadow-inner">
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">ALDAR</span>
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">Masdar City</span>
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">MILLENNIUM</span>
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">TRYANO</span>
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">SEPHORA</span>
+                    <span class="text-xl font-bold text-gray-400 p-2 border rounded-md">Sharaf DG</span>
+                </div>
+                <!-- Brand Logos (Represented by text/boxes) -->
+                <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10 p-6 mt-6 bg-gray-50 rounded-xl shadow-inner">
+                    <span class="text-lg font-semibold text-primary p-2">Microsoft</span>
+                    <span class="text-lg font-semibold text-primary p-2">HP / HPE</span>
+                    <span class="text-lg font-semibold text-primary p-2">CISCO</span>
+                    <span class="text-lg font-semibold text-primary p-2">FORTINET</span>
+                    <span class="text-lg font-semibold text-primary p-2">Honeywell</span>
+                    <span class="text-lg font-semibold text-primary p-2">HIKVISION</span>
+                    <span class="text-lg font-semibold text-primary p-2">D-Link</span>
+                    <span class="text-lg font-semibold text-primary p-2">VERTIV</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Our Values Section -->
+        <section id="values" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-12 text-center border-b-2 border-secondary pb-4">Our Core Value: Customer Focus</h2>
+
+            <div class="max-w-6xl mx-auto bg-white p-10 rounded-xl shadow-2xl">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center mb-10">
+                    <div class="flex flex-col items-center p-4 bg-gray-50 rounded-lg shadow-md border-b-2 border-secondary">
+                        <span class="text-4xl font-bold text-primary">01</span>
+                        <p class="mt-2 text-sm font-medium text-gray-700">Customer Understanding</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4 bg-gray-50 rounded-lg shadow-md border-b-2 border-secondary">
+                        <span class="text-4xl font-bold text-primary">02</span>
+                        <p class="mt-2 text-sm font-medium text-gray-700">Anticipate Needs</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4 bg-gray-50 rounded-lg shadow-md border-b-2 border-secondary">
+                        <span class="text-4xl font-bold text-primary">03</span>
+                        <p class="mt-2 text-sm font-medium text-gray-700">Being Accessible</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4 bg-gray-50 rounded-lg shadow-md border-b-2 border-secondary">
+                        <span class="text-4xl font-bold text-primary">04</span>
+                        <p class="mt-2 text-sm font-medium text-gray-700">Collect Feedback</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6 mt-10">
+                    <h3 class="text-2xl font-semibold text-primary flex items-center">
+                        <svg class="h-6 w-6 mr-3 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.692C5.64 15.352 7 14 7 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        Seamless Communication
+                    </h3>
+                    <p class="text-gray-700 border-l-4 border-gray-200 pl-4">We provide multiple channels for communication (phone, email, live chat, social media) and ensure a seamless experience as customers move without any downtime or obstructions.</p>
+
+                    <h3 class="text-2xl font-semibold text-primary flex items-center">
+                        <svg class="h-6 w-6 mr-3 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M10 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V5a2 2 0 012-2z"></path></svg>
+                        Proactive Support
+                    </h3>
+                    <p class="text-gray-700 border-l-4 border-gray-200 pl-4">We implement monitoring tools to identify and address recurring technical issues before customers even report them, significantly boosting productivity and avoiding downtimes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. About Us Section -->
+        <section id="about" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-8 text-center border-b-2 border-secondary pb-4">About INFRATECH</h2>
+
+            <div class="max-w-5xl mx-auto bg-white p-10 rounded-xl shadow-2xl">
+                <h3 class="text-3xl font-semibold text-secondary mb-6">Your Trusted Technology Partner</h3>
+                <p class="text-lg text-gray-700 mb-6">INFRATECH IT Network Services LLC is the most reliable quality platform for all kinds of Information and Communication Technology products, maintenance, and services. We are the one-stop IT solution in the UAE, Oman, and Saudi Arabia to deliver and cater to all your technical queries with an expert panel of certified professionals.</p>
+
+                <div class="grid md:grid-cols-3 gap-6 text-center mt-8">
+                    <div class="p-4 bg-primary text-white rounded-lg shadow-md">
+                        <p class="text-4xl font-bold">100+</p>
+                        <p class="text-sm">Projects Delivered</p>
+                    </div>
+                    <div class="p-4 bg-primary text-white rounded-lg shadow-md">
+                        <p class="text-4xl font-bold">3</p>
+                        <p class="text-sm">Countries Served</p>
+                    </div>
+                    <div class="p-4 bg-primary text-white rounded-lg shadow-md">
+                        <p class="text-4xl font-bold">Certified</p>
+                        <p class="text-sm">Expert Panel</p>
+                    </div>
+                </div>
+
+                <p class="text-lg text-gray-700 mt-6">We have successfully delivered over 100 projects in the Middle East with quality services, and our core team is always available for all your technical services. Our core operations team is located in the United Arab Emirates.</p>
+            </div>
+        </section>
+
+        <!-- 6. Careers Section -->
+        <section id="careers" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-8 text-center border-b-2 border-secondary pb-4">Join Our Team</h2>
+            <p class="text-xl text-gray-600 mb-10 text-center max-w-3xl mx-auto">Grab your opportunity to learn, grow, and take your career to the next level. We are hiring sincere, energetic, positive, and enthusiastic candidates.</p>
+
+            <div class="max-w-4xl mx-auto bg-white p-10 rounded-xl shadow-2xl">
+                <h3 class="text-2xl font-bold text-secondary mb-6">Current Openings:</h3>
+                <ul class="space-y-4">
+                    <li class="p-4 bg-gray-50 rounded-lg flex justify-between items-center hover:bg-gray-100 transition">
+                        <span class="text-lg font-medium text-gray-800">1. Pre Sales Engineer</span>
+                        <a href="mailto:careers@infratechme.com" class="text-primary hover:text-blue-700 font-semibold">Apply Now &rarr;</a>
+                    </li>
+                    <li class="p-4 bg-gray-50 rounded-lg flex justify-between items-center hover:bg-gray-100 transition">
+                        <span class="text-lg font-medium text-gray-800">2. ELV Technician</span>
+                        <a href="mailto:careers@infratechme.com" class="text-primary hover:text-blue-700 font-semibold">Apply Now &rarr;</a>
+                    </li>
+                    <li class="p-4 bg-gray-50 rounded-lg flex justify-between items-center hover:bg-gray-100 transition">
+                        <span class="text-lg font-medium text-gray-800">3. Junior IT Engineer</span>
+                        <a href="mailto:careers@infratechme.com" class="text-primary hover:text-blue-700 font-semibold">Apply Now &rarr;</a>
+                    </li>
+                </ul>
+
+                <div class="mt-8 p-6 bg-secondary text-primary rounded-lg text-center">
+                    <p class="text-xl font-bold mb-3">Submit your resume:</p>
+                    <p class="text-lg font-medium">Send your resume along with a cover letter to <a href="mailto:careers@infratechme.com" class="underline">careers@infratechme.com</a></p>
+                    <p class="text-sm mt-2 opacity-90">Our recruitment team will get in touch once your CV has been reviewed.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact Us Section -->
+        <section id="contact" class="section-content pt-16">
+            <h2 class="text-4xl font-bold text-primary mb-4 text-center">Get in Touch with Us</h2>
+            <p class="text-xl text-gray-600 mb-12 text-center max-w-3xl mx-auto">Contact us for all your ELV and IT technical needs. We're here to assist you with any inquiries or support.</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Contact Form -->
+                <div class="lg:col-span-2 bg-white p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-2xl font-semibold text-primary mb-6">Submit Your Request</h3>
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="mb-4">
+                            <label for="firstName" class="block text-gray-700 font-medium mb-2">Your First Name</label>
+                            <input type="text" id="firstName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Enter your first name" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Your Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Your Message / Technical Need</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Describe your technical needs" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-secondary text-primary font-bold py-3 px-8 rounded-full hover:opacity-90 transition transform hover:scale-[1.01] w-full md:w-auto">Submit Request</button>
+                    </form>
+                    <div id="form-message" class="mt-4 p-3 rounded-lg hidden"></div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <div class="p-6 bg-primary text-white rounded-xl shadow-xl">
+                        <h4 class="text-xl font-bold mb-3 flex items-center">
+                            <svg class="h-6 w-6 mr-3 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            Email Support
+                        </h4>
+                        <p class="text-lg">Support: <a href="mailto:support@infratechme.com" class="underline">support@infratechme.com</a></p>
+                        <p class="text-lg">Enquiry: <a href="mailto:info@infratechme.com" class="underline">info@infratechme.com</a></p>
+                    </div>
+
+                    <div class="p-6 bg-primary text-white rounded-xl shadow-xl">
+                        <h4 class="text-xl font-bold mb-3 flex items-center">
+                            <svg class="h-6 w-6 mr-3 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            Business Hours
+                        </h4>
+                        <p class="text-lg">Monday - Saturday: 8AM - 5PM</p>
+                        <p class="text-lg font-bold mt-2">24/7 Emergency Support</p>
+                        <p class="text-sm">Reach through: +971 2 621 5500</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Location Details -->
+            <div class="mt-12 bg-gray-100 p-8 rounded-xl shadow-inner">
+                <h3 class="text-2xl font-bold text-primary mb-6 text-center">Our Locations</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Abu Dhabi - Head Office</h4>
+                        <p class="text-gray-600">Infratech IT Network Services LLC</p>
+                        <p class="text-gray-600">Mazyad Mall Tower 1, 4th Floor</p>
+                        <p class="text-gray-600">PB Number: 144930</p>
+                        <p class="text-gray-600">MBZ - Abu Dhabi, United Arab Emirates</p>
+                        <p class="font-semibold mt-2">Contact: +971 2 621 5580</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Dubai - Branch Office</h4>
+                        <p class="text-gray-600">Infratech IT Network Services LLC</p>
+                        <p class="text-gray-600">Bank Melli Iran Building, Level 2-201</p>
+                        <p class="text-gray-600">Khalid Bin Al Waleed Street</p>
+                        <p class="text-gray-600">Dubai, United Arab Emirates</p>
+                        <p class="font-semibold mt-2">Contact: +971 50 416 550</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12 pt-10 pb-6">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-gray-700 pb-8 mb-6">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-extrabold text-secondary mb-3">INFRATECH</h3>
+                    <p class="text-sm text-gray-400">Your Trusted Technology Partner in the Middle East, delivering quality ELV and IT Network Services.</p>
+                </div>
+                <!-- Navigation -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" onclick="navigate('about')" class="hover:text-secondary transition">About Us</a></li>
+                        <li><a href="#services" onclick="navigate('services')" class="hover:text-secondary transition">Services & Clients</a></li>
+                        <li><a href="#vision" onclick="navigate('vision')" class="hover:text-secondary transition">Vision & Mission</a></li>
+                        <li><a href="#careers" onclick="navigate('careers')" class="hover:text-secondary transition">Careers</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Contact</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>Abu Dhabi HO: <span class="text-secondary">+971 2 621 5580</span></li>
+                        <li>Emergency: <span class="text-secondary">+971 2 621 5500</span></li>
+                        <li>Email: <a href="mailto:info@infratechme.com" class="hover:text-secondary underline">info@infratechme.com</a></li>
+                        <li>Address: Mazyad Mall Tower 1, Abu Dhabi, UAE</li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Subscribe to our newsletter</h4>
+                    <form onsubmit="handleNewsletterSubmit(event)">
+                        <input type="email" placeholder="Your email" class="w-full p-2 rounded-md bg-gray-700 text-white border-0 mb-3 focus:ring-secondary focus:border-secondary" required>
+                        <button type="submit" class="bg-secondary text-primary font-bold py-2 px-4 rounded-full w-full hover:opacity-90 transition">Submit</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2025 INFRATECH IT Network Services LLC. All rights reserved.</p>
+                <div class="flex space-x-4 mt-3 md:mt-0">
+                    <span class="text-xs">ICV CERTIFIED</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for SPA Navigation and Form Handling -->
+    <script>
+        const sections = ['home', 'vision', 'services', 'values', 'about', 'careers', 'contact'];
+
+        // Function to handle SPA navigation
+        function navigate(targetId) {
+            // Hide all content sections
+            sections.forEach(id => {
+                document.getElementById(id).style.display = 'none';
+            });
+
+            // Show the target section
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.style.display = 'block';
+                // Scroll to the top of the main content area
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            // Update active state in desktop navigation
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            const activeLink = document.getElementById(`nav-${targetId}`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+
+            // Close mobile menu after navigation
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+                document.getElementById('mobile-menu-button').setAttribute('aria-expanded', 'false');
+            }
+        }
+
+        // Initialize the app: navigate to the default section based on hash or default to 'home'
+        window.onload = function() {
+            const hash = window.location.hash.substring(1);
+            if (sections.includes(hash)) {
+                navigate(hash);
+            } else {
+                navigate('home');
+            }
+
+            // Add event listener for the mobile menu button
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true' || false;
+                mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Set up mobile links to close the menu
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    // Update the URL hash
+                    window.location.hash = link.getAttribute('href');
+                    // Navigate function will handle the rest
+                });
+            });
+
+            // Handle browser back/forward buttons
+            window.addEventListener('hashchange', () => {
+                const newHash = window.location.hash.substring(1);
+                if (sections.includes(newHash)) {
+                    navigate(newHash);
+                } else {
+                    navigate('home');
+                }
+            });
+        }
+
+        // Simple form submission handler (since this is a front-end only file)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const formMessage = document.getElementById('form-message');
+            const firstName = document.getElementById('firstName').value;
+
+            formMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+            formMessage.classList.add('bg-green-100', 'text-green-700');
+            formMessage.innerHTML = `Thank you, **${firstName}**! Your request has been received. Our team will get back to you shortly.`;
+            document.getElementById('contact-form').reset();
+        }
+
+        function handleNewsletterSubmit(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('input[type="email"]').value;
+            // In a real application, you would send this to a backend service.
+            alert(`Thank you for subscribing with ${email}!`);
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

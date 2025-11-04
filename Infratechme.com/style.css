@@ -1,0 +1,89 @@
+  /* Custom styles for professional aesthetics and font loading */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            --primary-color: #0d47a1; /* Deep Blue */
+            --secondary-color: #ffb300; /* Amber */
+            --third-color:#c5b07f;
+
+
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a202c; /* Dark text */
+            background-color: #f8fafc; /* Light background */
+        }
+        .header-bg {
+            background-color: rgb(122, 165, 214);
+        }
+        .text-primary {
+            color: var(--primary-color);
+        }
+        .bg-secondary {
+            background-color: var(--secondary-color);
+        }
+        .section-content {
+            min-height: calc(100vh - 10rem); /* Ensure content fills viewport */
+            display: none;
+        }
+        /* Custom styling for the service cards */
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(13, 71, 161, 0.2), 0 4px 6px -2px rgba(13, 71, 161, 0.1);
+        }
+        .nav-link.active {
+            border-bottom: 2px solid var(--secondary-color);
+            font-weight: 600;
+        }
+ 
+ 
+.hero-section {
+    /* The linear-gradient creates a dark overlay with 40% opacity (0.4) */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('assets/Waste-Management-Services-sm.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white; /* This makes your text white so it stands out */
+}
+
+/* Other existing CSS... */
+
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+    url('assets/Waste-Management-Services-sm.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white; 
+}
+
+/* New CSS for the image slider */
+.hero-slider {
+    /* List all your background images here, separated by a comma. */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url('assets/Waste-Management-Services-sm.jpg'), url('assets/al\ sharaqiya\ vehicle.png'); /* Replace with your image paths */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    animation: slideIn 10s infinite; /* The animation property */
+}
+
+/* Define the animation keyframes */
+@keyframes slideIn {
+    0% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url('assets/images/banners/Navy\ Blue\ Minimalist\ Business\ Conference\ Banner.png');
+    }
+    33% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url('assets/images/banners/Navy\ Blue\ Minimalist\ Business\ Conference\ Banner.png');
+    }
+    66% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url('assets/images/banners/Navy\ Blue\ Minimalist\ Business\ Conference\ Banner.png');
+    }
+    100% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url('assets/images/banners/Navy\ Blue\ Minimalist\ Business\ Conference\ Banner.png');
+    }
+}
